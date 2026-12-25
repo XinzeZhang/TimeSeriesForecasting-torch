@@ -28,6 +28,8 @@ The historical experiment identifier `pa` refers to the SFTS architecture ablati
 
 ![Git shows commit 09b43df adding pa.arch.csv on December 30, 2022. The SMAPE means are 3.952e-02 for pesn and 3.933e-02 for pces.](archive/pa-arch-git.png)
 
+[Open the Git history screenshot (PNG)](archive/pa-arch-git.png)
+
 We captured this screenshot while preparing the correction. Git marks `pa.arch.csv` as added (`A`) in commit `09b43df`. The SHA-256 checksum at the bottom matches the [checksum for the released CSV](SHA256SUMS.txt).
 
 ## Table 6.6 in Xinze Zhang’s doctoral thesis
@@ -35,6 +37,8 @@ We captured this screenshot while preparing the correction. Git marks `pa.arch.c
 Xinze Zhang received his PhD from Huazhong University of Science and Technology in 2023. Table 6.6 on page 121 of the archived April 2023 thesis draft shows distinct results for ETO-ESN and ETO-CES. The 2024 journal article calls the latter ETO-CESN. At Table 7’s precision, the mean SMAPE values for ETO-ESN and ETO-CESN round to **3.95E-02** and **3.93E-02**, respectively.
 
 ![Thesis Table 6.6. ETO-ESN has mean SMAPE 0.03952 and NRMSE 0.1729. ETO-CES has mean SMAPE 0.03933 and NRMSE 0.1718.](archive/thesis-table-6-6.png)
+
+[Open Table 6.6 from the doctoral thesis (PNG)](archive/thesis-table-6-6.png)
 
 Xinze Zhang, *基于随机映射的时间序列深度学习预测建模技术*, doctoral thesis, Huazhong University of Science and Technology, Chapter 6, Table 6.6. [View the thesis record on CNKI](https://kns.cnki.net/kcms2/article/abstract?v=EGWHCHCdhfdaUU2T6NdJATDykzJxTEzsB5P7VbJoe-AICGWA1GJnk6utsY8iBrZy8Hd_cPB5fIPM6_R8nbedLyNLqId5Tv-F9Glxlsr0BrhVha4lOf2cfo8yYIN_XgJRgG5UE7TJfzuqz9aVWzfjsaajbuzNYq3MjyzRBpLYA30q70qpuXpLebCN31ZzzJ7w).
 
