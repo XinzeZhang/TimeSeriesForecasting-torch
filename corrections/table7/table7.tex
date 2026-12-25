@@ -1,0 +1,33 @@
+% Corrected Table 7. The enclosing document controls numbering.
+% Requires booktabs and amssymb. Only the six ETO-ESN numbers change.
+\begin{table*}[t]
+\centering
+\caption{SFTS forecasting errors by candidate architecture. Entries are means
+with sample standard deviations in parentheses across 15 archived runs.}
+\label{tab:eto-sfts-architecture}
+\begingroup
+\small
+\setlength{\tabcolsep}{4pt}
+\newcommand{\etoYes}{\(\checkmark\)}
+\newcommand{\etoNo}{\(\times\)}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccccccc@{}}
+\toprule
+ & \multicolumn{4}{c}{Candidate architectures} & \multicolumn{3}{c}{Test errors} \\
+\cmidrule(lr){2-5}\cmidrule(l){6-8}
+Method & ESN & CNN & CESN & ESCN & MAPE & SMAPE & RMSE \\
+\midrule
+ETO-ESN   & \etoYes & \etoNo  & \etoNo  & \etoNo  & 7.72E-02 (7.40E-04) & 3.95E-02 (4.45E-04) & 3.94E-02 (4.27E-04) \\
+ETO-CNN   & \etoNo  & \etoYes & \etoNo  & \etoNo  & 8.75E-02 (1.45E-03) & 4.44E-02 (7.23E-04) & 4.42E-02 (6.42E-04) \\
+ETO-CESN  & \etoNo  & \etoNo  & \etoYes & \etoNo  & 7.69E-02 (3.52E-04) & 3.93E-02 (2.27E-04) & 3.92E-02 (2.12E-04) \\
+ETO-ESCN  & \etoNo  & \etoNo  & \etoNo  & \etoYes & 7.54E-02 (7.55E-04) & 3.86E-02 (4.23E-04) & 3.81E-02 (4.27E-04) \\
+ETO-CCESN & \etoYes & \etoYes & \etoYes & \etoYes & \textbf{6.69E-02} (1.39E-03) & \textbf{3.27E-02} (7.98E-04) & \textbf{3.36E-02} (6.92E-04) \\
+\bottomrule
+\end{tabular*}
+\par\smallskip
+\begin{minipage}{\textwidth}
+\footnotesize
+A check mark denotes an allowed candidate. Bold type marks the lowest mean in each column.
+Each score uses the same 19,964 one-step test targets in original units.
+\end{minipage}
+\endgroup
+\end{table*}

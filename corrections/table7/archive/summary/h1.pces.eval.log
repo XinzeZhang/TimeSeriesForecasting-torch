@@ -1,0 +1,8 @@
+[2022-12-21 09:49:14] pa.H1.PCES: ================================================================================
+[2022-12-21 09:49:14] pa.H1.PCES: Dataset: pa	 Model: pces	 H: 1	 Series-id: 0 	 Trail-Nums: 15
+[2022-12-21 09:49:14] pa.H1.PCES: Testing SMAPE	LastNaive:	0.07247	Mean:	0.03933	Min:	0.03884	Max:	0.03959	Std:	0.0002272
+[2022-12-21 09:49:14] pa.H1.PCES: Testing NRMSE	LastNaive:	0.3463	Mean:	0.1718	Min:	0.1702	Max:	0.1736	Std:	0.0009317
+[2022-12-21 09:49:14] pa.H1.PCES: @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+[2022-12-21 09:49:14] pa.H1.PCES: Dataset: pa	 Model: pces	 H: 1	 Series-Nums: 1	 Trail-Nums: 15
+[2022-12-21 09:49:14] pa.H1.PCES: Testing smape	Mean:	0.03933	Std:	0.0002272
+[2022-12-21 09:49:14] pa.H1.PCES: Testing nrmse	Mean:	0.1718	Std:	0.0009317

@@ -1,0 +1,8 @@
+[2022-12-21 09:49:16] pa.H1.PETO: ================================================================================
+[2022-12-21 09:49:16] pa.H1.PETO: Dataset: pa	 Model: peto	 H: 1	 Series-id: 0 	 Trail-Nums: 15
+[2022-12-21 09:49:16] pa.H1.PETO: Testing SMAPE	LastNaive:	0.07247	Mean:	0.03272	Min:	0.03117	Max:	0.03432	Std:	0.0007985
+[2022-12-21 09:49:16] pa.H1.PETO: Testing NRMSE	LastNaive:	0.3463	Mean:	0.1474	Min:	0.1419	Max:	0.1532	Std:	0.003035
+[2022-12-21 09:49:16] pa.H1.PETO: @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+[2022-12-21 09:49:16] pa.H1.PETO: Dataset: pa	 Model: peto	 H: 1	 Series-Nums: 1	 Trail-Nums: 15
+[2022-12-21 09:49:16] pa.H1.PETO: Testing smape	Mean:	0.03272	Std:	0.0007985
+[2022-12-21 09:49:16] pa.H1.PETO: Testing nrmse	Mean:	0.1474	Std:	0.003035

@@ -1,0 +1,8 @@
+[2022-12-21 09:49:13] pa.H1.PCNN: ================================================================================
+[2022-12-21 09:49:13] pa.H1.PCNN: Dataset: pa	 Model: pcnn	 H: 1	 Series-id: 0 	 Trail-Nums: 15
+[2022-12-21 09:49:13] pa.H1.PCNN: Testing SMAPE	LastNaive:	0.07247	Mean:	0.04443	Min:	0.04341	Max:	0.04537	Std:	0.0007227
+[2022-12-21 09:49:13] pa.H1.PCNN: Testing NRMSE	LastNaive:	0.3463	Mean:	0.1938	Min:	0.1897	Max:	0.1981	Std:	0.002815
+[2022-12-21 09:49:13] pa.H1.PCNN: @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+[2022-12-21 09:49:13] pa.H1.PCNN: Dataset: pa	 Model: pcnn	 H: 1	 Series-Nums: 1	 Trail-Nums: 15
+[2022-12-21 09:49:13] pa.H1.PCNN: Testing smape	Mean:	0.04443	Std:	0.0007227
+[2022-12-21 09:49:13] pa.H1.PCNN: Testing nrmse	Mean:	0.1938	Std:	0.002815

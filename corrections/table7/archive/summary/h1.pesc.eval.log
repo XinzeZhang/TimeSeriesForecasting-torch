@@ -1,0 +1,8 @@
+[2022-12-21 09:49:15] pa.H1.PESC: ================================================================================
+[2022-12-21 09:49:15] pa.H1.PESC: Dataset: pa	 Model: pesc	 H: 1	 Series-id: 0 	 Trail-Nums: 15
+[2022-12-21 09:49:15] pa.H1.PESC: Testing SMAPE	LastNaive:	0.07247	Mean:	0.03859	Min:	0.03764	Max:	0.03918	Std:	0.0004226
+[2022-12-21 09:49:15] pa.H1.PESC: Testing NRMSE	LastNaive:	0.3463	Mean:	0.1673	Min:	0.1631	Max:	0.17	Std:	0.001872
+[2022-12-21 09:49:15] pa.H1.PESC: @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+[2022-12-21 09:49:15] pa.H1.PESC: Dataset: pa	 Model: pesc	 H: 1	 Series-Nums: 1	 Trail-Nums: 15
+[2022-12-21 09:49:15] pa.H1.PESC: Testing smape	Mean:	0.03859	Std:	0.0004226
+[2022-12-21 09:49:15] pa.H1.PESC: Testing nrmse	Mean:	0.1673	Std:	0.001872
